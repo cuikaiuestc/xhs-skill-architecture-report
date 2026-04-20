@@ -3,21 +3,22 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>小红书矩阵号 8 个技能架构信息图</title>
+  <title>小红书创作大师全链路自动化架构</title>
   <style>
     :root {
-      --ink: #10211e;
-      --muted: #596b66;
-      --line: #cfe3dd;
+      --ink: #14211e;
+      --muted: #5f6f6b;
+      --line: #cfe0d9;
       --paper: #ffffff;
-      --band: #f7fbf9;
-      --green: #0f6b5f;
-      --teal: #1c8e7e;
-      --cyan: #35a7b2;
-      --coral: #f05b4f;
-      --yellow: #f5b942;
-      --leaf: #6b9a3c;
-      --red: #bc4f3f;
+      --band: #f5faf7;
+      --mint: #0f6b5f;
+      --teal: #1e8c82;
+      --blue: #327aa3;
+      --coral: #d85b50;
+      --gold: #d89a22;
+      --leaf: #6b8f38;
+      --plum: #765b8f;
+      --charcoal: #203331;
     }
 
     * { box-sizing: border-box; }
@@ -28,56 +29,62 @@
       background: #fbfdfc;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
         "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
-      line-height: 1.6;
+      line-height: 1.62;
       letter-spacing: 0;
     }
 
-    a { color: var(--green); text-decoration: none; }
+    a { color: var(--mint); text-decoration: none; }
     a:hover { text-decoration: underline; }
-
-    .wrap {
-      width: min(1180px, calc(100% - 40px));
-      margin: 0 auto;
-    }
+    .wrap { width: min(1180px, calc(100% - 40px)); margin: 0 auto; }
 
     header {
-      padding: 54px 0 34px;
-      background: #f1f8f5;
+      padding: 58px 0 36px;
+      background:
+        linear-gradient(135deg, rgba(15,107,95,.12), rgba(216,154,34,.10)),
+        #f7fbf9;
       border-bottom: 1px solid var(--line);
     }
 
     .eyebrow {
       display: inline-flex;
       padding: 6px 10px;
-      border: 1px solid #aacfc6;
+      border: 1px solid #a9cfc5;
       border-radius: 8px;
-      color: var(--green);
+      color: var(--mint);
       background: #ffffff;
       font-size: 14px;
       font-weight: 800;
     }
 
     h1 {
-      max-width: 980px;
+      max-width: 1040px;
       margin: 22px 0 18px;
-      font-size: clamp(38px, 6vw, 76px);
+      font-size: clamp(38px, 6vw, 74px);
       line-height: 1.04;
       letter-spacing: 0;
     }
 
+    h2 {
+      margin: 0;
+      font-size: clamp(30px, 4.8vw, 50px);
+      line-height: 1.1;
+      letter-spacing: 0;
+    }
+
+    h3 {
+      margin: 12px 0 8px;
+      font-size: 21px;
+      line-height: 1.22;
+      letter-spacing: 0;
+    }
+
     .lead {
-      max-width: 860px;
+      max-width: 920px;
       color: var(--muted);
       font-size: 21px;
     }
 
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 26px;
-    }
-
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
     .btn {
       display: inline-flex;
       min-height: 44px;
@@ -85,18 +92,17 @@
       justify-content: center;
       padding: 10px 16px;
       border-radius: 8px;
-      border: 1px solid var(--green);
+      border: 1px solid var(--mint);
       font-weight: 800;
     }
-
-    .btn.primary { background: var(--green); color: #ffffff; }
-    .btn.secondary { background: #ffffff; color: var(--green); }
+    .btn.primary { background: var(--mint); color: #ffffff; }
+    .btn.secondary { background: #ffffff; color: var(--mint); }
 
     nav {
       position: sticky;
       top: 0;
-      z-index: 10;
-      background: rgba(255, 255, 255, 0.94);
+      z-index: 20;
+      background: rgba(255,255,255,.95);
       border-bottom: 1px solid var(--line);
       backdrop-filter: blur(12px);
     }
@@ -108,64 +114,28 @@
       padding: 12px 0;
       white-space: nowrap;
     }
+    nav a { color: var(--muted); font-size: 14px; font-weight: 800; }
 
-    nav a {
-      color: var(--muted);
-      font-size: 14px;
-      font-weight: 800;
-    }
-
-    section {
-      padding: 66px 0;
-      border-bottom: 1px solid var(--line);
-    }
-
+    section { padding: 66px 0; border-bottom: 1px solid var(--line); }
     section.band { background: var(--band); }
 
     .section-head {
       display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(280px, 0.55fr);
+      grid-template-columns: minmax(0, .95fr) minmax(280px, .55fr);
       gap: 28px;
       align-items: end;
       margin-bottom: 28px;
     }
 
-    h2 {
-      margin: 0;
-      font-size: clamp(30px, 5vw, 50px);
-      line-height: 1.1;
-      letter-spacing: 0;
-    }
+    .note { margin: 0; color: var(--muted); font-size: 17px; }
 
-    .note {
-      margin: 0;
-      color: var(--muted);
-      font-size: 17px;
-    }
-
-    .visual {
-      border: 1px solid var(--line);
-      border-radius: 8px;
-      background: #ffffff;
-      overflow: hidden;
-    }
-
-    .visual img {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
-
-    .grid {
-      display: grid;
-      gap: 14px;
-    }
-
-    .cols-4 { grid-template-columns: repeat(4, 1fr); }
-    .cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid { display: grid; gap: 14px; }
     .cols-2 { grid-template-columns: repeat(2, 1fr); }
+    .cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .cols-4 { grid-template-columns: repeat(4, 1fr); }
 
     .tile,
+    .card,
     .skill,
     .checkpoint {
       border: 1px solid var(--line);
@@ -176,53 +146,58 @@
 
     .tile strong {
       display: block;
-      color: var(--green);
+      color: var(--mint);
       font-size: 36px;
       line-height: 1;
     }
 
     .tile span,
+    .card p,
     .skill p,
-    .checkpoint p {
-      color: var(--muted);
-    }
+    .checkpoint p { color: var(--muted); }
 
-    .skill {
-      min-height: 250px;
-      position: relative;
-    }
-
-    .tag {
+    .badge {
       display: inline-flex;
       padding: 5px 9px;
       border-radius: 8px;
       color: #ffffff;
-      background: var(--green);
+      background: var(--mint);
       font-size: 12px;
       font-weight: 800;
     }
 
-    .skill:nth-child(2) .tag { background: var(--teal); }
-    .skill:nth-child(3) .tag { background: var(--cyan); }
-    .skill:nth-child(4) .tag { background: var(--coral); }
-    .skill:nth-child(5) .tag { background: var(--yellow); color: #1f2417; }
-    .skill:nth-child(6) .tag { background: var(--ink); }
-    .skill:nth-child(7) .tag { background: var(--leaf); }
-    .skill:nth-child(8) .tag { background: var(--red); }
+    .blue { background: var(--blue); }
+    .coral { background: var(--coral); }
+    .gold { background: var(--gold); color: #1f2417; }
+    .leaf { background: var(--leaf); }
+    .plum { background: var(--plum); }
+    .dark { background: var(--charcoal); }
 
-    h3 {
-      margin: 14px 0 8px;
-      font-size: 21px;
-      line-height: 1.2;
+    .flow {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 14px;
+      align-items: stretch;
     }
 
-    .meta {
-      margin-top: 14px;
-      padding-top: 12px;
-      border-top: 1px solid var(--line);
+    .flow .card {
+      min-height: 210px;
+      position: relative;
+    }
+
+    .arrow {
       color: var(--muted);
-      font-size: 14px;
+      font-weight: 800;
+      margin: 8px 0 0;
     }
+
+    .visual {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #ffffff;
+      overflow: hidden;
+    }
+    .visual img { display: block; width: 100%; height: auto; }
 
     table {
       width: 100%;
@@ -232,7 +207,6 @@
       overflow: hidden;
       background: #ffffff;
     }
-
     th, td {
       padding: 14px 16px;
       border-bottom: 1px solid var(--line);
@@ -240,14 +214,23 @@
       vertical-align: top;
       font-size: 15px;
     }
-
-    th {
-      color: #173b36;
-      background: #edf7f4;
-      font-weight: 800;
-    }
-
+    th { color: #173b36; background: #edf7f4; font-weight: 800; }
     tr:last-child td { border-bottom: 0; }
+
+    .status {
+      display: inline-flex;
+      min-width: 70px;
+      justify-content: center;
+      padding: 3px 8px;
+      border-radius: 8px;
+      font-size: 12px;
+      font-weight: 800;
+      color: #ffffff;
+      background: var(--mint);
+    }
+    .status.auto { background: var(--blue); }
+    .status.required { background: var(--coral); }
+    .status.optional { background: var(--gold); color: #1f2417; }
 
     .path {
       display: block;
@@ -256,20 +239,14 @@
       font-size: 13px;
     }
 
-    footer {
-      padding: 40px 0;
-      color: var(--muted);
-      background: #ffffff;
-    }
+    footer { padding: 40px 0; color: var(--muted); background: #ffffff; }
 
     @media (max-width: 920px) {
       .section-head,
       .cols-2,
       .cols-3,
-      .cols-4 {
-        grid-template-columns: 1fr;
-      }
-
+      .cols-4,
+      .flow { grid-template-columns: 1fr; }
       h1 { font-size: 42px; }
       section { padding: 48px 0; }
       .wrap { width: min(100% - 28px, 1180px); }
@@ -280,12 +257,12 @@
 <body>
   <header>
     <div class="wrap">
-      <span class="eyebrow">小红书矩阵号 · 8 个技能架构信息图</span>
-      <h1>把运营动作拆成可复用技能，而不是先锁死选题。</h1>
-      <p class="lead">这套设计让运营人员围绕电子文档工作：类目配置、选题、采样、brief、草稿、审稿、发布后监控和竞品监控彼此独立，靠状态字段和文件交接形成闭环。</p>
+      <span class="eyebrow">xhs-Create-Master · 全链路自动化 + 人工确认</span>
+      <h1>少配置，强确认，让运营只在关键判断点介入。</h1>
+      <p class="lead">这版架构把 Notion 设为唯一协作入口，把多账号登录态交给单机多 MCP 实例隔离，把选题、采样、创作、审稿、发布交接、数据监控和竞品监控串成可自动推进的流水线。</p>
       <div class="actions">
-        <a class="btn primary" href="#architecture">看架构图</a>
-        <a class="btn secondary" href="#skills">看 8 个技能解释</a>
+        <a class="btn primary" href="#necessity">看必要性验证</a>
+        <a class="btn secondary" href="#automation">看自动化链路</a>
       </div>
     </div>
   </header>
@@ -293,11 +270,12 @@
   <nav>
     <div class="wrap">
       <a href="#overview">总览</a>
-      <a href="#architecture">逻辑关系</a>
-      <a href="#skills">技能解释</a>
-      <a href="#layers">设计要点</a>
-      <a href="#handoff">运营交接</a>
-      <a href="#paths">本地路径</a>
+      <a href="#necessity">必要性</a>
+      <a href="#automation">自动化链路</a>
+      <a href="#accounts">多账号</a>
+      <a href="#skills">技能分工</a>
+      <a href="#checkpoints">确认点</a>
+      <a href="#github">发布信息</a>
     </div>
   </nav>
 
@@ -305,26 +283,157 @@
     <section id="overview">
       <div class="wrap">
         <div class="section-head">
-          <h2>能力目标</h2>
-          <p class="note">不是把 VIPTHINK 某批选题做完，而是把未来任意类目的运营流程变成一套可复制、可审稿、可回溯的技能系统。</p>
+          <h2>现在的目标</h2>
+          <p class="note">不是让运营维护一堆表，而是用少量必填配置启动自动化，再由系统生成和回填大部分运营资产。</p>
         </div>
         <div class="grid cols-4">
-          <div class="tile"><strong>8</strong><span>独立技能，覆盖内容全链路</span></div>
-          <div class="tile"><strong>16</strong><span>空白 run 模板 CSV</span></div>
-          <div class="tile"><strong>4</strong><span>能力分层：通用、类目、执行、样例</span></div>
-          <div class="tile"><strong>0</strong><span>必须端到端硬耦合的步骤</span></div>
+          <div class="tile"><strong>1</strong><span>Notion 作为唯一配置入口</span></div>
+          <div class="tile"><strong>9</strong><span>中文协作表覆盖账号到复盘</span></div>
+          <div class="tile"><strong>3</strong><span>人工强确认：账号、选题、发布</span></div>
+          <div class="tile"><strong>N</strong><span>单机多 MCP 实例承载多账号</span></div>
         </div>
       </div>
     </section>
 
-    <section id="architecture" class="band">
+    <section id="necessity" class="band">
       <div class="wrap">
         <div class="section-head">
-          <h2>逻辑关系</h2>
-          <p class="note">前 6 个技能负责内容生产到发布交接；后 2 个技能把发布表现和竞品变化回流到下一轮选题。</p>
+          <h2>配置必要性验证</h2>
+          <p class="note">把配置分成三类：必须人工确认、应由系统自动生成、可延后处理。这样团队不会被“配置感”拖住。</p>
+        </div>
+        <table>
+          <thead>
+            <tr>
+              <th>配置项</th>
+              <th>必要性</th>
+              <th>为什么不能省</th>
+              <th>怎么降低运营成本</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>小红书账号资产</td>
+              <td><span class="status required">必须</span></td>
+              <td>决定发布身份、登录态、风控边界和责任人。</td>
+              <td>只录一次；后续自动按账号调用对应 MCP 端口。</td>
+            </tr>
+            <tr>
+              <td>账号角色/人设</td>
+              <td><span class="status required">必须</span></td>
+              <td>同一个选题给妈妈号、老师号、品牌号写法完全不同。</td>
+              <td>用 2-3 个模板人设起步，后续从高表现内容迭代。</td>
+            </tr>
+            <tr>
+              <td>项目轮次</td>
+              <td><span class="status required">必须</span></td>
+              <td>标记当前类目、目标人群、目标市场和本轮账号组合。</td>
+              <td>复制示例轮次，只改类目、目标和账号。</td>
+            </tr>
+            <tr>
+              <td>关键词拓展</td>
+              <td><span class="status auto">自动</span></td>
+              <td>运营只需要给种子词，拓词和分类可以由技能生成。</td>
+              <td>系统生成候选词，运营只删错词和标优先级。</td>
+            </tr>
+            <tr>
+              <td>热帖样本采集</td>
+              <td><span class="status auto">自动</span></td>
+              <td>选题需要证据，但人工逐条搜效率低。</td>
+              <td>MCP 自动搜；失败时只进入补采队列。</td>
+            </tr>
+            <tr>
+              <td>选题审批</td>
+              <td><span class="status required">必须</span></td>
+              <td>防止无证据、品牌风险或重复选题进入创作。</td>
+              <td>系统打分排序，运营只点通过、打回或补证据。</td>
+            </tr>
+            <tr>
+              <td>内容 brief 和草稿</td>
+              <td><span class="status auto">自动</span></td>
+              <td>需要结构化创作，但不需要人工从零写。</td>
+              <td>技能生成标题、封面字、正文和素材脚本。</td>
+            </tr>
+            <tr>
+              <td>发布前审稿</td>
+              <td><span class="status required">必须</span></td>
+              <td>价格、承诺、竞品对比和品牌口径不能自动放行。</td>
+              <td>只审系统标记的风险点和待确认项。</td>
+            </tr>
+            <tr>
+              <td>本地文档维护</td>
+              <td><span class="status optional">取消</span></td>
+              <td>运营远程协作不应该依赖本地 Markdown/CSV。</td>
+              <td>Notion 是唯一配置源，本地只保留技能运行代码。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="automation">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>全链路自动化</h2>
+          <p class="note">系统负责推进，人在关键点确认。每一步都有输入、动作、输出和失败兜底。</p>
+        </div>
+        <div class="flow">
+          <article class="card">
+            <span class="badge">输入</span>
+            <h3>少量人工启动配置</h3>
+            <p>账号资产、项目轮次、账号角色、种子词。运营只需要确认真实账号、人设边界和本轮目标。</p>
+            <p class="arrow">Notion 表：00 / 01 / 02 / 03</p>
+          </article>
+          <article class="card">
+            <span class="badge blue">自动</span>
+            <h3>拓词、采样、选题、创作</h3>
+            <p>技能自动拓展关键词，抓取热帖样本，抽取评论信号，生成选题、brief、草稿和素材脚本。</p>
+            <p class="arrow">技能：topic / sample / brief / draft</p>
+          </article>
+          <article class="card">
+            <span class="badge coral">确认</span>
+            <h3>审批后发布和复盘</h3>
+            <p>人确认选题和发布口径；发布技能只吃已批准内容；数据和竞品信号自动回流下一轮。</p>
+            <p class="arrow">Notion 表：05 / 06 / 07 / 08</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="accounts" class="band">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>多账号不需要多台电脑</h2>
+          <p class="note">需要隔离的是 cookie 和端口，不是物理设备。一台固定电脑或服务器可以运行多个独立实例。</p>
         </div>
         <div class="visual">
-          <img src="assets/skill-chain-architecture.svg" alt="小红书矩阵号 8 个技能链路架构图" />
+          <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="单机多账号 MCP 实例架构">
+            <rect width="1200" height="520" fill="#ffffff"/>
+            <rect x="54" y="52" width="300" height="400" rx="8" fill="#f5faf7" stroke="#cfe0d9"/>
+            <text x="84" y="96" font-size="28" font-weight="700" fill="#14211e" font-family="Arial, 'PingFang SC', sans-serif">Notion 调度表</text>
+            <text x="84" y="136" font-size="17" fill="#5f6f6b" font-family="Arial, 'PingFang SC', sans-serif">小红书账号资产</text>
+            <text x="84" y="170" font-size="17" fill="#5f6f6b" font-family="Arial, 'PingFang SC', sans-serif">内容生产任务</text>
+            <text x="84" y="204" font-size="17" fill="#5f6f6b" font-family="Arial, 'PingFang SC', sans-serif">发布账号映射</text>
+            <text x="84" y="238" font-size="17" fill="#5f6f6b" font-family="Arial, 'PingFang SC', sans-serif">登录状态记录</text>
+            <rect x="430" y="52" width="310" height="400" rx="8" fill="#fffaf0" stroke="#ecd9a5"/>
+            <text x="460" y="96" font-size="28" font-weight="700" fill="#14211e" font-family="Arial, 'PingFang SC', sans-serif">调度器</text>
+            <text x="460" y="136" font-size="17" fill="#5f6f6b" font-family="Arial, 'PingFang SC', sans-serif">读取小红书账号</text>
+            <text x="460" y="170" font-size="17" fill="#5f6f6b" font-family="Arial, 'PingFang SC', sans-serif">选择 MCP 端口</text>
+            <text x="460" y="204" font-size="17" fill="#5f6f6b" font-family="Arial, 'PingFang SC', sans-serif">检查登录状态</text>
+            <text x="460" y="238" font-size="17" fill="#5f6f6b" font-family="Arial, 'PingFang SC', sans-serif">需要时请求人工扫码</text>
+            <rect x="818" y="46" width="326" height="108" rx="8" fill="#0f6b5f"/>
+            <text x="846" y="84" font-size="22" font-weight="700" fill="#ffffff" font-family="Arial, 'PingFang SC', sans-serif">18061 VIPTHINK 妈妈号</text>
+            <text x="846" y="118" font-size="15" fill="#d9f2ed" font-family="Arial, 'PingFang SC', sans-serif">./accounts/vipthink-mom/data</text>
+            <rect x="818" y="204" width="326" height="108" rx="8" fill="#327aa3"/>
+            <text x="846" y="242" font-size="22" font-weight="700" fill="#ffffff" font-family="Arial, 'PingFang SC', sans-serif">18062 小学数学老师号</text>
+            <text x="846" y="276" font-size="15" fill="#e4f3fb" font-family="Arial, 'PingFang SC', sans-serif">./accounts/math-teacher/data</text>
+            <rect x="818" y="362" width="326" height="108" rx="8" fill="#d85b50"/>
+            <text x="846" y="400" font-size="22" font-weight="700" fill="#ffffff" font-family="Arial, 'PingFang SC', sans-serif">18063 理性选课妈妈号</text>
+            <text x="846" y="434" font-size="15" fill="#ffe9e7" font-family="Arial, 'PingFang SC', sans-serif">./accounts/choice-mom/data</text>
+            <path d="M354 252 H430" stroke="#7b8f88" stroke-width="3"/>
+            <path d="M740 252 H818" stroke="#7b8f88" stroke-width="3"/>
+            <path d="M790 252 V100 H818" stroke="#7b8f88" stroke-width="3" fill="none"/>
+            <path d="M790 252 V416 H818" stroke="#7b8f88" stroke-width="3" fill="none"/>
+          </svg>
         </div>
       </div>
     </section>
@@ -332,118 +441,65 @@
     <section id="skills">
       <div class="wrap">
         <div class="section-head">
-          <h2>8 个技能解释</h2>
-          <p class="note">每个技能都有独立输入、输出和人工节点。运营可以单独使用，也可以按状态顺序串起来。</p>
+          <h2>总控和 8 个子技能</h2>
+          <p class="note">`xhs-create-master` 不再只是提示下一步，而是读取 Notion 状态、找卡点、调度子技能并回填结果。</p>
         </div>
-        <div class="grid cols-4">
-          <article class="skill">
-            <span class="tag">01</span>
-            <h3>xhs-account-positioning</h3>
-            <p>定义类目、人群、矩阵账号角色、内容支柱和禁区。</p>
-            <div class="meta">运营要点：先确认账号角色。<br />技术要点：输出 `account_roles.csv` 和定位文档。</div>
-          </article>
-          <article class="skill">
-            <span class="tag">02</span>
-            <h3>xhs-topic-research</h3>
-            <p>基于种子词拓词，结合样本生成候选选题和审核队列。</p>
-            <div class="meta">运营要点：只批准有证据的选题。<br />技术要点：消费定位文档和样本库存。</div>
-          </article>
-          <article class="skill">
-            <span class="tag">03</span>
-            <h3>xhs-sample-collector</h3>
-            <p>采集高热、最新、历史报告和人工链接样本，抽取评论需求。</p>
-            <div class="meta">运营要点：搜索坏了就粘链接。<br />技术要点：处理 `note_id`、`xsec_token`、backlog。</div>
-          </article>
-          <article class="skill">
-            <span class="tag">04</span>
-            <h3>xhs-brief-builder</h3>
-            <p>把 approved 选题转成创作者能执行的内容 brief。</p>
-            <div class="meta">运营要点：确认核心回答。<br />技术要点：输出 `content_briefs/*.md` 和 brief 队列。</div>
-          </article>
-          <article class="skill">
-            <span class="tag">05</span>
-            <h3>xhs-content-draft</h3>
-            <p>根据 brief 生成标题、封面字、正文、标签和素材脚本。</p>
-            <div class="meta">运营要点：不把草稿直接发。<br />技术要点：草稿状态进入 `draft_queue.csv`。</div>
-          </article>
-          <article class="skill">
-            <span class="tag">06</span>
-            <h3>xhs-editorial-review</h3>
-            <p>审查品牌口径、风险、素材、排期，并生成发布交接表。</p>
-            <div class="meta">运营要点：发布前必须有人负责。<br />技术要点：只有 `approved_to_publish` 能交给发布技能。</div>
-          </article>
-          <article class="skill">
-            <span class="tag">07</span>
-            <h3>xhs-post-metrics-monitor</h3>
-            <p>追踪发布后的曝光、阅读、互动、线索和评论信号。</p>
-            <div class="meta">运营要点：按账号角色复盘。<br />技术要点：输出 `post_metrics.csv` 和迭代动作。</div>
-          </article>
-          <article class="skill">
-            <span class="tag">08</span>
-            <h3>xhs-competitor-monitor</h3>
-            <p>监控竞品账号和关键词，识别可跟进的内容机会。</p>
-            <div class="meta">运营要点：学习结构，不搬运。<br />技术要点：输出 `competitor_watch.csv` 并回流选题。</div>
-          </article>
+        <div class="grid cols-3">
+          <article class="skill"><span class="badge dark">总控</span><h3>xhs-create-master</h3><p>读取 Notion，识别当前阶段，判断是否需要人确认，自动调用下一个子技能。</p></article>
+          <article class="skill"><span class="badge">01</span><h3>账号定位</h3><p>维护账号角色、人设边界、内容支柱和禁区。</p></article>
+          <article class="skill"><span class="badge blue">02</span><h3>选题研究</h3><p>基于种子词自动拓词，生成候选选题和优先级。</p></article>
+          <article class="skill"><span class="badge plum">03</span><h3>样本采集</h3><p>搜索关键词热帖、竞品内容和评论信号，失败进入补采队列。</p></article>
+          <article class="skill"><span class="badge coral">04</span><h3>内容 Brief</h3><p>把已通过选题转成创作者可以执行的内容简报。</p></article>
+          <article class="skill"><span class="badge gold">05</span><h3>草稿生成</h3><p>生成标题、封面字、正文、标签和素材脚本。</p></article>
+          <article class="skill"><span class="badge dark">06</span><h3>审稿交接</h3><p>检查品牌口径、价格、竞品措辞和素材风险。</p></article>
+          <article class="skill"><span class="badge leaf">07</span><h3>数据监控</h3><p>发布后记录曝光、阅读、互动、线索和评论信号。</p></article>
+          <article class="skill"><span class="badge coral">08</span><h3>竞品监控</h3><p>追踪竞品账号和关键词，把机会回流到选题池。</p></article>
         </div>
       </div>
     </section>
 
-    <section id="layers" class="band">
+    <section id="checkpoints" class="band">
       <div class="wrap">
         <div class="section-head">
-          <h2>技术层与运营层</h2>
-          <p class="note">技术层负责结构化、采样、状态和容错；运营层负责判断、批准、口径和责任归属。</p>
-        </div>
-        <div class="visual">
-          <img src="assets/ops-tech-layers.svg" alt="运营层与技术层设计要点图" />
-        </div>
-      </div>
-    </section>
-
-    <section id="handoff">
-      <div class="wrap">
-        <div class="section-head">
-          <h2>运营交接节点</h2>
-          <p class="note">这套技能包的关键不是全自动，而是让每个节点都有清楚的输入、输出、负责人和状态。</p>
+          <h2>人的介入点</h2>
+          <p class="note">全链路自动化不等于无人决策。人只在影响账号安全、品牌风险和资源投入的位置确认。</p>
         </div>
         <table>
           <thead>
-            <tr><th>节点</th><th>运营动作</th><th>技术产物</th><th>不能跳过的原因</th></tr>
+            <tr><th>节点</th><th>系统自动做什么</th><th>你确认什么</th><th>确认后推进到哪里</th></tr>
           </thead>
           <tbody>
-            <tr><td>账号定位</td><td>确认类目、人群、账号角色</td><td>account_roles.csv</td><td>避免后续内容调性混乱</td></tr>
-            <tr><td>选题批准</td><td>从候选池选 approved</td><td>topic_review_queue.csv</td><td>避免无证据选题进入创作</td></tr>
-            <tr><td>样本补证</td><td>搜索故障时粘完整链接</td><td>manual_search_links.csv</td><td>避免 MCP 单点故障卡死流程</td></tr>
-            <tr><td>审稿</td><td>确认品牌口径、价格、竞品措辞</td><td>review_queue.csv</td><td>降低发布风险</td></tr>
-            <tr><td>发布交接</td><td>批准 `approved_to_publish`</td><td>publish_handoff.csv</td><td>保证自动发布只吃已批准内容</td></tr>
-            <tr><td>复盘回流</td><td>根据数据和评论调整方向</td><td>post_metrics.csv</td><td>让下一轮选题变聪明</td></tr>
+            <tr><td>账号启用</td><td>检查账号表、MCP 端口和登录状态</td><td>这个账号是否可发布、是否需要扫码</td><td>内容生产和发布队列</td></tr>
+            <tr><td>选题审批</td><td>生成选题、样本证据、风险等级和优先级</td><td>通过、打回、补证据、换账号角色</td><td>内容 brief</td></tr>
+            <tr><td>审稿发布</td><td>生成草稿、封面字、标签、素材脚本和风险提醒</td><td>品牌口径、价格优惠、竞品对比、发布时间</td><td>自动发布技能</td></tr>
+            <tr><td>数据复盘</td><td>采集数据、评论信号和竞品变化</td><td>是否复投、扩题、改封面、暂停方向</td><td>下一轮选题池</td></tr>
           </tbody>
         </table>
       </div>
     </section>
 
-    <section id="paths" class="band">
+    <section id="github">
       <div class="wrap">
         <div class="section-head">
-          <h2>本地路径</h2>
-          <p class="note">页面可以直接打开；空白 run 模板用于未来每个类目复制。</p>
+          <h2>发布信息</h2>
+          <p class="note">这个页面是静态 HTML，可直接用 GitHub Pages 发布；Notion 继续作为协作和配置入口。</p>
         </div>
         <div class="grid cols-2">
           <div class="checkpoint">
-            <h3>信息图页面</h3>
+            <h3>本地 HTML</h3>
             <span class="path">/Users/takuya/Documents/New project/xhs-matrix-workflow/report-site/xhs_skill_architecture_infographic.html</span>
           </div>
           <div class="checkpoint">
-            <h3>空白 run 模板</h3>
-            <span class="path">/Users/takuya/Documents/New project/xhs-matrix-workflow/runs/_template</span>
+            <h3>Notion 入口</h3>
+            <span class="path">https://www.notion.so/3488663bb4bf815ea6a9e29d1b02b2c7</span>
           </div>
           <div class="checkpoint">
-            <h3>能力路线图</h3>
-            <span class="path">/Users/takuya/Documents/New project/xhs-matrix-workflow/docs/capability_skill_roadmap.md</span>
+            <h3>发布仓库建议名</h3>
+            <span class="path">xhs-create-master-report</span>
           </div>
           <div class="checkpoint">
-            <h3>运营说明</h3>
-            <span class="path">/Users/takuya/Documents/New project/xhs-matrix-workflow/docs/operator_quickstart.md</span>
+            <h3>发布方式</h3>
+            <span class="path">GitHub Pages · main branch / root</span>
           </div>
         </div>
       </div>
@@ -452,8 +508,8 @@
 
   <footer>
     <div class="wrap">
-      <strong>设计原则：</strong>
-      工具负责把事情结构化，运营负责做判断；任何外部工具失败都进入 backlog，不让整条链路停住。
+      <strong>结论：</strong>
+      必要配置只保留账号、项目轮次、人设和审批规则；选题、采样、创作、监控和回流尽量自动化，人在关键风险点确认。
     </div>
   </footer>
 </body>

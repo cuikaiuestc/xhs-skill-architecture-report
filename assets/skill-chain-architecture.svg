@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
-  <title id="title">小红书矩阵号 8 个技能链路架构图</title>
-  <desc id="desc">从类目配置到账号定位、选题、采样、brief、草稿、审稿、发布后监控和竞品监控的数据流。</desc>
+  <title id="title">小红书创作大师技能链路架构图</title>
+  <desc id="desc">由 xhs-create-master 总控，调度账号定位、选题、采样、brief、草稿、审稿、发布后监控和竞品监控。</desc>
   <rect width="1200" height="680" fill="#f7fbf9"/>
   <rect x="40" y="42" width="1120" height="86" rx="8" fill="#ffffff" stroke="#cfe3dd"/>
-  <text x="70" y="82" font-family="Arial, 'PingFang SC', sans-serif" font-size="28" font-weight="700" fill="#10211e">8 个技能不是一条硬编码流水线</text>
+  <text x="70" y="82" font-family="Arial, 'PingFang SC', sans-serif" font-size="28" font-weight="700" fill="#10211e">xhs-create-master 总控，8 个子技能执行</text>
   <text x="70" y="112" font-family="Arial, 'PingFang SC', sans-serif" font-size="17" fill="#5b6b67">每一步都以 Markdown / CSV 流转，运营可以在关键节点确认、补证据、暂停或回退。</text>
 
   <g font-family="Arial, 'PingFang SC', sans-serif">
