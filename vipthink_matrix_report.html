@@ -1,0 +1,570 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>小红书矩阵号能力技能包阶段汇报</title>
+  <style>
+    :root {
+      --ink: #15211f;
+      --muted: #5d6f6a;
+      --line: #dbe9e4;
+      --paper: #ffffff;
+      --band: #f5faf8;
+      --green: #0f6b5f;
+      --teal: #1c8e7e;
+      --cyan: #35a7b2;
+      --coral: #f05b4f;
+      --yellow: #f5b942;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: #fbfdfc;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC",
+        "Hiragino Sans GB", "Microsoft YaHei", Arial, sans-serif;
+      line-height: 1.6;
+      letter-spacing: 0;
+    }
+
+    a { color: var(--green); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .wrap {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    header {
+      background: linear-gradient(180deg, #f2faf7 0%, #ffffff 100%);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      gap: 42px;
+      align-items: center;
+      min-height: 86vh;
+      padding: 56px 0 36px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px;
+      border: 1px solid #b9ddd5;
+      border-radius: 8px;
+      color: var(--green);
+      background: #ffffff;
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    h1 {
+      margin: 24px 0 18px;
+      font-size: clamp(42px, 7vw, 82px);
+      line-height: 1.02;
+      letter-spacing: 0;
+    }
+
+    .lead {
+      max-width: 760px;
+      color: var(--muted);
+      font-size: 21px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 28px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 8px;
+      border: 1px solid var(--green);
+      font-weight: 700;
+    }
+
+    .btn.primary {
+      color: #fff;
+      background: var(--green);
+    }
+
+    .btn.secondary {
+      color: var(--green);
+      background: #fff;
+    }
+
+    .hero-visual img,
+    .image-strip img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      background: rgba(255, 255, 255, 0.94);
+      border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+
+    nav .wrap {
+      display: flex;
+      gap: 18px;
+      overflow-x: auto;
+      padding: 12px 0;
+      white-space: nowrap;
+    }
+
+    nav a {
+      color: var(--muted);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    section {
+      padding: 70px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    section.band { background: var(--band); }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: minmax(0, 0.9fr) minmax(260px, 0.55fr);
+      gap: 32px;
+      align-items: end;
+      margin-bottom: 28px;
+    }
+
+    h2 {
+      margin: 0;
+      font-size: clamp(30px, 5vw, 50px);
+      line-height: 1.1;
+      letter-spacing: 0;
+    }
+
+    .section-note {
+      margin: 0;
+      color: var(--muted);
+      font-size: 17px;
+    }
+
+    .grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .grid.cols-3 { grid-template-columns: repeat(3, 1fr); }
+    .grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
+    .grid.cols-2 { grid-template-columns: repeat(2, 1fr); }
+
+    .metric,
+    .tile,
+    .doc-link,
+    .topic {
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: var(--paper);
+      padding: 18px;
+    }
+
+    .metric strong {
+      display: block;
+      color: var(--green);
+      font-size: 38px;
+      line-height: 1;
+    }
+
+    .metric span,
+    .tile p,
+    .topic p {
+      color: var(--muted);
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .pill {
+      padding: 6px 10px;
+      border-radius: 8px;
+      background: #e8f5f1;
+      color: #16453f;
+      font-size: 13px;
+      font-weight: 700;
+    }
+
+    .status {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 5px 9px;
+      border-radius: 8px;
+      background: #eef8f5;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    th, td {
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--line);
+      text-align: left;
+      vertical-align: top;
+      font-size: 15px;
+    }
+
+    th {
+      background: #edf7f4;
+      color: #173b36;
+      font-weight: 800;
+    }
+
+    tr:last-child td { border-bottom: 0; }
+
+    .progress {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 10px;
+      margin-top: 24px;
+    }
+
+    .step {
+      min-height: 96px;
+      padding: 12px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+    }
+
+    .step.done {
+      color: #fff;
+      background: var(--green);
+      border-color: var(--green);
+    }
+
+    .step.current {
+      color: #fff;
+      background: var(--teal);
+      border-color: var(--teal);
+    }
+
+    .step small {
+      display: block;
+      opacity: 0.82;
+      margin-top: 6px;
+    }
+
+    .warning {
+      padding: 18px;
+      border: 1px solid #f2cf83;
+      border-radius: 8px;
+      background: #fff8e6;
+      color: #4a3b14;
+    }
+
+    .doc-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .doc-link {
+      display: block;
+    }
+
+    .doc-link strong {
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    .doc-link span {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      padding: 42px 0;
+      color: var(--muted);
+      background: #ffffff;
+    }
+
+    @media (max-width: 860px) {
+      .hero,
+      .section-head,
+      .grid.cols-2,
+      .grid.cols-3,
+      .grid.cols-4,
+      .doc-list {
+        grid-template-columns: 1fr;
+      }
+
+      .progress {
+        grid-template-columns: 1fr;
+      }
+
+      h1 { font-size: 44px; }
+      section { padding: 48px 0; }
+      .wrap { width: min(100% - 28px, 1180px); }
+      table { display: block; overflow-x: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap hero">
+      <div>
+        <span class="eyebrow">小红书矩阵号 · 能力技能包阶段汇报</span>
+        <h1>先搭运营可复用的链路，再跑具体类目。</h1>
+        <p class="lead">当前重点已从“定一批具体选题”切换为“搭建运营人员未来可使用的技能包”。VIPTHINK 作为验证样例保留，通用能力包含定位、选题、采样、brief、创作、审稿、监控和竞品监控。</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#status">看当前进度</a>
+          <a class="btn secondary" href="#docs">打开文档索引</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/pipeline-map.svg" alt="VIPTHINK 小红书矩阵号 pipeline 路线图" />
+      </div>
+    </div>
+  </header>
+
+  <nav>
+    <div class="wrap">
+      <a href="#summary">总览</a>
+      <a href="#insight">报告洞察</a>
+      <a href="#pipeline">路线图</a>
+      <a href="#scheme-a">验证样例</a>
+      <a href="#content">内容产物</a>
+      <a href="#blocker">卡点</a>
+      <a href="#next">下一步</a>
+      <a href="#docs">文档</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="summary">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>一句话结论</h2>
+          <p class="section-note">现在不先定死某个选题池，而是先把运营链路能力产品化：每个技能都吃电子文档、吐结构化表格，并允许人工在关键节点介入。</p>
+        </div>
+        <div class="grid cols-4">
+          <div class="metric"><strong>8</strong><span>通用技能已搭建</span></div>
+          <div class="metric"><strong>10+</strong><span>核心流转表模板</span></div>
+          <div class="metric"><strong>1</strong><span>VIPTHINK 验证样例</span></div>
+          <div class="metric"><strong>0</strong><span>端到端强耦合依赖</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="insight" class="band">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>报告洞察</h2>
+          <p class="section-note">VIPTHINK 报告用于验证这套链路是否能处理真实搜索词、热帖、选题和卡点；它不是固定业务模板。</p>
+        </div>
+        <div class="image-strip">
+          <img src="assets/funnel-insight.svg" alt="VIPTHINK 漏斗关键词洞察图" />
+        </div>
+        <div class="grid cols-3" style="margin-top: 18px;">
+          <div class="tile">
+            <span class="status">验证价值</span>
+            <h3>真实报告能跑通</h3>
+            <p>Excel 里的搜索词、热帖链接、漏斗数据已经被转成表格资产。</p>
+          </div>
+          <div class="tile">
+            <span class="status">能力沉淀</span>
+            <h3>样本采集可降级</h3>
+            <p>搜索工具超时时，运营可以用人工链接桥接继续补样本。</p>
+          </div>
+          <div class="tile">
+            <span class="status">业务隔离</span>
+            <h3>类目配置可替换</h3>
+            <p>换一个类目时，只需要重填 category brief 和种子词。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pipeline">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>路线图完成度</h2>
+          <p class="section-note">主线已从单个类目测试升级为通用技能包搭建。自动发布已有，数据监控和竞品监控已先完成模板与技能骨架。</p>
+        </div>
+        <div class="progress" aria-label="路线图完成度">
+          <div class="step done"><strong>定位 Skill</strong><small>已搭建</small></div>
+          <div class="step done"><strong>选题 Skill</strong><small>已搭建</small></div>
+          <div class="step done"><strong>采样 Skill</strong><small>已搭建</small></div>
+          <div class="step done"><strong>Brief/草稿</strong><small>已搭建</small></div>
+          <div class="step current"><strong>审稿交接</strong><small>已搭建</small></div>
+          <div class="step"><strong>自动发布</strong><small>待接表</small></div>
+          <div class="step"><strong>监控/竞品</strong><small>骨架完成</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="scheme-a" class="band">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>VIPTHINK 验证样例</h2>
+          <p class="section-note">这个样例用来证明技能包能处理真实业务数据；未来运营可以替换成任意类目。</p>
+        </div>
+        <table>
+          <thead>
+            <tr><th>验证项</th><th>当前结果</th><th>沉淀能力</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>报告解析</td><td>已解析 Excel 搜索词和热帖</td><td>历史报告可转为样本资产</td></tr>
+            <tr><td>拓词选题</td><td>已生成拓词表和候选选题表</td><td>任意类目可复用字段</td></tr>
+            <tr><td>采样卡点</td><td>搜索 MCP 超时</td><td>人工链接桥接和补采队列</td></tr>
+            <tr><td>内容交接</td><td>已生成 brief、草稿、审稿队列样例</td><td>运营可按状态推进</td></tr>
+            <tr><td>监控准备</td><td>已建监控和竞品模板</td><td>发布后可回流选题</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="content">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>技能包状态</h2>
+          <p class="section-note">现在的主要产物是可复用技能，而不是一批固定内容。</p>
+        </div>
+        <div class="grid cols-2">
+          <div class="topic">
+            <span class="status">skill_ready</span>
+            <h3>xhs-account-positioning / xhs-topic-research</h3>
+            <p>负责从类目配置到拓词、样本、候选选题。</p>
+            <a href="../docs/capability_skill_roadmap.md">打开能力路线图</a>
+          </div>
+          <div class="topic">
+            <span class="status">skill_ready</span>
+            <h3>xhs-sample-collector</h3>
+            <p>负责自动采样、人工链接桥接、样本库存和补采队列。</p>
+            <a href="../skills/xhs-sample-collector/SKILL.md">打开采样 Skill</a>
+          </div>
+          <div class="topic">
+            <span class="status">skill_ready</span>
+            <h3>xhs-brief-builder / xhs-content-draft</h3>
+            <p>负责把批准选题变成 brief，再生成标题、封面字和正文草稿。</p>
+            <a href="../skills/xhs-brief-builder/SKILL.md">打开 Brief Skill</a>
+          </div>
+          <div class="topic">
+            <span class="status">skill_ready</span>
+            <h3>review / metrics / competitor</h3>
+            <p>负责审稿交接、发布后监控和竞品内容机会回流。</p>
+            <a href="../skills/xhs-editorial-review/SKILL.md">打开审稿 Skill</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="blocker" class="band">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>当前卡点</h2>
+          <p class="section-note">MCP 服务和登录可用，首页 feed 与新鲜详情可读；搜索工具仍超时，历史报告旧链接详情不稳定。</p>
+        </div>
+        <div class="warning">
+          <strong>处理方式：</strong>搜索列表获取改走人工桥接：把小红书搜索结果链接填入 CSV，脚本抽取 note_id/xsec_token，再用可用的详情工具补评论。工具恢复后按高优先级关键词补采，再回填评论信号和最新热帖。
+        </div>
+        <div class="pill-row">
+          <span class="pill">check_login_status 可用</span>
+          <span class="pill">list_feeds 已恢复</span>
+          <span class="pill">search_feeds 超时</span>
+          <span class="pill">新鲜 get_feed_detail 可用</span>
+          <span class="pill">旧链接详情待补采</span>
+          <span class="pill">hybrid_sampling_mode 已启用</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="next">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>下一步</h2>
+          <p class="section-note">先让内容链路出样板，同时继续补齐数据采样链路。</p>
+        </div>
+        <div class="grid cols-3">
+          <div class="tile">
+            <h3>1. 选一个新类目</h3>
+            <p>让运营按模板填写 category brief，验证技能包能否脱离 VIPTHINK 复用。</p>
+          </div>
+          <div class="tile">
+            <h3>2. 跑一次技能链</h3>
+            <p>从账号定位到审稿交接，人工在表格里确认每个状态。</p>
+          </div>
+          <div class="tile">
+            <h3>3. 对接发布和监控</h3>
+            <p>把 `approved_to_publish` 的交接表接入已有自动发布，再开始数据回流。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="docs" class="band">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>文档入口</h2>
+          <p class="section-note">汇报页只放最常用入口，完整目录仍在项目文件夹中。</p>
+        </div>
+        <div class="doc-list">
+          <a class="doc-link" href="../docs/matrix_workflow_blueprint.md"><strong>矩阵号 Workflow 蓝图</strong><span>../docs/matrix_workflow_blueprint.md</span></a>
+          <a class="doc-link" href="xhs_skill_architecture_infographic.html"><strong>8 技能架构信息图</strong><span>xhs_skill_architecture_infographic.html</span></a>
+          <a class="doc-link" href="../docs/capability_skill_roadmap.md"><strong>能力技能路线图</strong><span>../docs/capability_skill_roadmap.md</span></a>
+          <a class="doc-link" href="../docs/operator_quickstart.md"><strong>运营使用说明</strong><span>../docs/operator_quickstart.md</span></a>
+          <a class="doc-link" href="../docs/pipeline_runbook.md"><strong>Pipeline Runbook</strong><span>../docs/pipeline_runbook.md</span></a>
+          <a class="doc-link" href="../docs/path_index.md"><strong>本地路径索引</strong><span>../docs/path_index.md</span></a>
+          <a class="doc-link" href="../runs/_template/RUN_TEMPLATE.md"><strong>空白 Run 模板</strong><span>../runs/_template/RUN_TEMPLATE.md</span></a>
+          <a class="doc-link" href="../reports/vipthink_report_digest_2026-04-19.md"><strong>VIPTHINK 搜索报告消化</strong><span>../reports/vipthink_report_digest_2026-04-19.md</span></a>
+          <a class="doc-link" href="../briefs/vipthink_topic_research_options_2026-04-19.md"><strong>内容选题模拟测试方案</strong><span>../briefs/vipthink_topic_research_options_2026-04-19.md</span></a>
+          <a class="doc-link" href="../runs/2026-04-19-vipthink-scheme-a/topic_report.md"><strong>方案 A 测试报告</strong><span>../runs/2026-04-19-vipthink-scheme-a/topic_report.md</span></a>
+          <a class="doc-link" href="../runs/2026-04-19-vipthink-scheme-a/review_ready/review_queue.csv"><strong>审稿队列</strong><span>../runs/2026-04-19-vipthink-scheme-a/review_ready/review_queue.csv</span></a>
+          <a class="doc-link" href="../runs/2026-04-19-vipthink-scheme-a/ops/manual_search_bridge.md"><strong>人工搜索桥接</strong><span>../runs/2026-04-19-vipthink-scheme-a/ops/manual_search_bridge.md</span></a>
+          <a class="doc-link" href="../runs/2026-04-19-vipthink-scheme-a/ops/mcp_incident_2026-04-19.md"><strong>MCP 卡点记录</strong><span>../runs/2026-04-19-vipthink-scheme-a/ops/mcp_incident_2026-04-19.md</span></a>
+          <a class="doc-link" href="../runs/2026-04-19-vipthink-scheme-a/EXAMPLE_RUN.md"><strong>VIPTHINK 示例说明</strong><span>../runs/2026-04-19-vipthink-scheme-a/EXAMPLE_RUN.md</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <strong>本地页面：</strong>
+      <span>/Users/takuya/Documents/New project/xhs-matrix-workflow/report-site/vipthink_matrix_report.html</span>
+    </div>
+  </footer>
+</body>
+</html>

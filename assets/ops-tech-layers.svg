@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
+  <title id="title">运营层与技术层设计要点</title>
+  <desc id="desc">展示运营层和技术层如何围绕文档、状态、MCP 和人工审核协作。</desc>
+  <rect width="1200" height="560" fill="#ffffff"/>
+  <rect x="50" y="52" width="510" height="420" rx="8" fill="#f7fbf9" stroke="#cfe3dd"/>
+  <rect x="640" y="52" width="510" height="420" rx="8" fill="#fff9ed" stroke="#f0d390"/>
+  <text x="86" y="104" font-family="Arial, 'PingFang SC', sans-serif" font-size="30" font-weight="700" fill="#0f6b5f">技术层</text>
+  <text x="676" y="104" font-family="Arial, 'PingFang SC', sans-serif" font-size="30" font-weight="700" fill="#8a4b24">运营层</text>
+
+  <g font-family="Arial, 'PingFang SC', sans-serif" font-size="17">
+    <circle cx="92" cy="158" r="8" fill="#0f6b5f"/>
+    <text x="116" y="164" fill="#10211e">Markdown / CSV 作为主数据格式</text>
+    <circle cx="92" cy="212" r="8" fill="#1c8e7e"/>
+    <text x="116" y="218" fill="#10211e">MCP 搜索、详情、主页能力只读采样</text>
+    <circle cx="92" cy="266" r="8" fill="#35a7b2"/>
+    <text x="116" y="272" fill="#10211e">normalize_xhs_links.py 抽取 note_id / token</text>
+    <circle cx="92" cy="320" r="8" fill="#f05b4f"/>
+    <text x="116" y="326" fill="#10211e">sampling_backlog 记录超时和缺证据</text>
+    <circle cx="92" cy="374" r="8" fill="#f5b942"/>
+    <text x="116" y="380" fill="#10211e">状态字段驱动技能之间的文件交接</text>
+    <circle cx="92" cy="428" r="8" fill="#6b9a3c"/>
+    <text x="116" y="434" fill="#10211e">发布后数据回流选题和竞品监控</text>
+
+    <circle cx="682" cy="158" r="8" fill="#8a4b24"/>
+    <text x="706" y="164" fill="#10211e">运营先确认类目、人群和账号角色</text>
+    <circle cx="682" cy="212" r="8" fill="#bc4f3f"/>
+    <text x="706" y="218" fill="#10211e">只批准有证据的选题进入 brief</text>
+    <circle cx="682" cy="266" r="8" fill="#f05b4f"/>
+    <text x="706" y="272" fill="#10211e">搜索故障时人工粘贴完整笔记链接</text>
+    <circle cx="682" cy="320" r="8" fill="#0f6b5f"/>
+    <text x="706" y="326" fill="#10211e">价格、承诺、竞品对比必须审稿</text>
+    <circle cx="682" cy="374" r="8" fill="#1c8e7e"/>
+    <text x="706" y="380" fill="#10211e">approved_to_publish 才能交给发布技能</text>
+    <circle cx="682" cy="428" r="8" fill="#35a7b2"/>
+    <text x="706" y="434" fill="#10211e">按数据复盘决定下一轮选题方向</text>
+  </g>
+
+  <rect x="220" y="500" width="760" height="34" rx="8" fill="#10211e"/>
+  <text x="250" y="523" font-family="Arial, 'PingFang SC', sans-serif" font-size="15" fill="#ffffff">设计目标：工具尽量自动化，决策保持可审计，失败不阻塞，发布前必须有人负责。</text>
+</svg>

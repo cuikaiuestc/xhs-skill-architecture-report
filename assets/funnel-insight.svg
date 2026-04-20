@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+  <title id="title">VIPTHINK 漏斗关键词洞察</title>
+  <desc id="desc">展示品牌词、评价词、价格词在阅读到转化阶段的变化。</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#F0F9F5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="760" fill="#F8FBFA"/>
+  <rect x="58" y="48" width="1284" height="664" rx="8" fill="url(#paper)" stroke="#DDEDE7"/>
+  <text x="100" y="116" font-family="Arial, 'PingFang SC', sans-serif" font-size="38" font-weight="700" fill="#162421">漏斗关键词：越靠近转化，越接近“决策搜索”</text>
+  <text x="100" y="156" font-family="Arial, 'PingFang SC', sans-serif" font-size="20" fill="#5B6F6A">用户不只是在找数学启蒙，而是在确认课程是否值得、是否适合海外、价格与对比。</text>
+  <g font-family="Arial, 'PingFang SC', sans-serif" font-size="18">
+    <text x="126" y="248" fill="#203B37" font-weight="700">首次阅读 → 留资</text>
+    <text x="126" y="338" fill="#203B37" font-weight="700">留资 → 出席</text>
+    <text x="126" y="428" fill="#203B37" font-weight="700">出席 → 转化</text>
+  </g>
+  <g font-family="Arial, 'PingFang SC', sans-serif">
+    <g transform="translate(316 220)">
+      <rect width="596" height="42" rx="8" fill="#0F6B5F"/>
+      <text x="18" y="28" font-size="17" fill="#FFFFFF">品牌词 165</text>
+      <rect y="52" width="160" height="42" rx="8" fill="#F05B4F"/>
+      <text x="18" y="80" font-size="17" fill="#FFFFFF">评价/疑虑 44</text>
+      <rect y="104" width="40" height="42" rx="8" fill="#F5B942"/>
+      <text x="18" y="132" font-size="17" fill="#1F2A28">价格 11</text>
+      <rect y="156" width="98" height="42" rx="8" fill="#35A7B2"/>
+      <text x="18" y="184" font-size="17" fill="#FFFFFF">海外 27</text>
+    </g>
+    <g transform="translate(316 310)">
+      <rect width="830" height="42" rx="8" fill="#0F6B5F"/>
+      <text x="18" y="28" font-size="17" fill="#FFFFFF">品牌词 230</text>
+      <rect y="52" width="260" height="42" rx="8" fill="#F05B4F"/>
+      <text x="18" y="80" font-size="17" fill="#FFFFFF">评价/疑虑 72</text>
+      <rect y="104" width="105" height="42" rx="8" fill="#F5B942"/>
+      <text x="18" y="132" font-size="17" fill="#1F2A28">价格 29</text>
+      <rect y="156" width="62" height="42" rx="8" fill="#35A7B2"/>
+      <text x="18" y="184" font-size="17" fill="#FFFFFF">海外 17</text>
+    </g>
+    <g transform="translate(316 400)">
+      <rect width="278" height="42" rx="8" fill="#0F6B5F"/>
+      <text x="18" y="28" font-size="17" fill="#FFFFFF">品牌词 77</text>
+      <rect y="52" width="94" height="42" rx="8" fill="#F05B4F"/>
+      <text x="18" y="80" font-size="17" fill="#FFFFFF">评价/疑虑 26</text>
+      <rect y="104" width="69" height="42" rx="8" fill="#F5B942"/>
+      <text x="18" y="132" font-size="17" fill="#1F2A28">价格 19</text>
+      <rect y="156" width="36" height="42" rx="8" fill="#35A7B2"/>
+      <text x="18" y="184" font-size="17" fill="#FFFFFF">海外 10</text>
+    </g>
+  </g>
+  <g font-family="Arial, 'PingFang SC', sans-serif">
+    <rect x="100" y="610" width="1200" height="64" rx="8" fill="#173B36"/>
+    <text x="130" y="650" font-size="22" font-weight="700" fill="#FFFFFF">优先承接词：</text>
+    <text x="290" y="650" font-size="22" fill="#E6FFFA">课程怎么样 / 价格 / 多少钱 / 是否适合海外 / 智商税 / 竞品对比</text>
+  </g>
+</svg>

@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">小红书矩阵号 8 个技能链路架构图</title>
+  <desc id="desc">从类目配置到账号定位、选题、采样、brief、草稿、审稿、发布后监控和竞品监控的数据流。</desc>
+  <rect width="1200" height="680" fill="#f7fbf9"/>
+  <rect x="40" y="42" width="1120" height="86" rx="8" fill="#ffffff" stroke="#cfe3dd"/>
+  <text x="70" y="82" font-family="Arial, 'PingFang SC', sans-serif" font-size="28" font-weight="700" fill="#10211e">8 个技能不是一条硬编码流水线</text>
+  <text x="70" y="112" font-family="Arial, 'PingFang SC', sans-serif" font-size="17" fill="#5b6b67">每一步都以 Markdown / CSV 流转，运营可以在关键节点确认、补证据、暂停或回退。</text>
+
+  <g font-family="Arial, 'PingFang SC', sans-serif">
+    <rect x="58" y="168" width="158" height="116" rx="8" fill="#0f6b5f"/>
+    <text x="80" y="204" font-size="18" font-weight="700" fill="#ffffff">1 账号定位</text>
+    <text x="80" y="233" font-size="14" fill="#d9f2ed">类目、人群、角色</text>
+    <text x="80" y="258" font-size="13" fill="#d9f2ed">account_roles.csv</text>
+
+    <rect x="250" y="168" width="158" height="116" rx="8" fill="#1c8e7e"/>
+    <text x="272" y="204" font-size="18" font-weight="700" fill="#ffffff">2 选题研究</text>
+    <text x="272" y="233" font-size="14" fill="#e0fbf6">拓词、候选选题</text>
+    <text x="272" y="258" font-size="13" fill="#e0fbf6">topic_candidates.csv</text>
+
+    <rect x="442" y="168" width="158" height="116" rx="8" fill="#35a7b2"/>
+    <text x="464" y="204" font-size="18" font-weight="700" fill="#ffffff">3 样本采集</text>
+    <text x="464" y="233" font-size="14" fill="#e8fbfd">MCP 或人工链接</text>
+    <text x="464" y="258" font-size="13" fill="#e8fbfd">sample_inventory.csv</text>
+
+    <rect x="634" y="168" width="158" height="116" rx="8" fill="#f05b4f"/>
+    <text x="656" y="204" font-size="18" font-weight="700" fill="#ffffff">4 内容 Brief</text>
+    <text x="656" y="233" font-size="14" fill="#ffe9e7">创作前交接</text>
+    <text x="656" y="258" font-size="13" fill="#ffe9e7">content_briefs/*.md</text>
+
+    <rect x="826" y="168" width="158" height="116" rx="8" fill="#f5b942"/>
+    <text x="848" y="204" font-size="18" font-weight="700" fill="#1f2417">5 草稿生成</text>
+    <text x="848" y="233" font-size="14" fill="#3c3b25">标题、正文、封面字</text>
+    <text x="848" y="258" font-size="13" fill="#3c3b25">content_drafts/*.md</text>
+
+    <rect x="58" y="386" width="158" height="116" rx="8" fill="#10211e"/>
+    <text x="80" y="422" font-size="18" font-weight="700" fill="#ffffff">6 审稿交接</text>
+    <text x="80" y="451" font-size="14" fill="#dce7e3">风险、素材、排期</text>
+    <text x="80" y="476" font-size="13" fill="#dce7e3">publish_handoff.csv</text>
+
+    <rect x="250" y="386" width="158" height="116" rx="8" fill="#6b9a3c"/>
+    <text x="272" y="422" font-size="18" font-weight="700" fill="#ffffff">7 数据监控</text>
+    <text x="272" y="451" font-size="14" fill="#eef7e8">表现和复盘</text>
+    <text x="272" y="476" font-size="13" fill="#eef7e8">post_metrics.csv</text>
+
+    <rect x="442" y="386" width="158" height="116" rx="8" fill="#bc4f3f"/>
+    <text x="464" y="422" font-size="18" font-weight="700" fill="#ffffff">8 竞品监控</text>
+    <text x="464" y="451" font-size="14" fill="#ffe9e6">账号和关键词</text>
+    <text x="464" y="476" font-size="13" fill="#ffe9e6">competitor_watch.csv</text>
+
+    <rect x="690" y="386" width="390" height="116" rx="8" fill="#ffffff" stroke="#cfe3dd"/>
+    <text x="720" y="424" font-size="20" font-weight="700" fill="#10211e">发布能力已存在</text>
+    <text x="720" y="456" font-size="15" fill="#5b6b67">本次技能包只负责把 approved_to_publish 的内容交接给发布技能。</text>
+    <text x="720" y="484" font-size="15" fill="#5b6b67">发布后链接回流给数据监控和竞品复盘。</text>
+  </g>
+
+  <g stroke="#7a8d88" stroke-width="2" fill="none">
+    <path d="M216 226 H250"/>
+    <path d="M408 226 H442"/>
+    <path d="M600 226 H634"/>
+    <path d="M792 226 H826"/>
+    <path d="M905 284 V338 H137 V386"/>
+    <path d="M216 444 H250"/>
+    <path d="M408 444 H442"/>
+    <path d="M600 444 H690"/>
+    <path d="M885 502 V584 H329 V502"/>
+    <path d="M885 502 V584 H521 V502"/>
+  </g>
+  <g fill="#7a8d88">
+    <path d="M247 226 l-9 -5 v10 z"/>
+    <path d="M439 226 l-9 -5 v10 z"/>
+    <path d="M631 226 l-9 -5 v10 z"/>
+    <path d="M823 226 l-9 -5 v10 z"/>
+    <path d="M137 383 l-5 -9 h10 z"/>
+    <path d="M247 444 l-9 -5 v10 z"/>
+    <path d="M439 444 l-9 -5 v10 z"/>
+    <path d="M687 444 l-9 -5 v10 z"/>
+    <path d="M329 505 l-5 9 h10 z"/>
+    <path d="M521 505 l-5 9 h10 z"/>
+  </g>
+
+  <rect x="58" y="554" width="1084" height="74" rx="8" fill="#ffffff" stroke="#cfe3dd"/>
+  <text x="86" y="586" font-family="Arial, 'PingFang SC', sans-serif" font-size="17" font-weight="700" fill="#0f6b5f">闭环设计</text>
+  <text x="190" y="586" font-family="Arial, 'PingFang SC', sans-serif" font-size="15" fill="#4e615d">数据监控和竞品监控把表现好的标题钩子、评论需求、选题空白回流到选题研究，形成下一轮内容生产。</text>
+  <text x="190" y="612" font-family="Arial, 'PingFang SC', sans-serif" font-size="15" fill="#4e615d">搜索故障、证据不足、品牌口径不清都进入 backlog 或人工审核，不阻塞全链路。</text>
+</svg>
